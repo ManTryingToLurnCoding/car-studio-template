@@ -229,6 +229,10 @@ fieldset.field { min-width: 0; }
 .voice-sms-close { position: absolute; top: 6px; right: 8px; width: 32px; height: 32px; border: 0; background: none; color: var(--text); font-size: 20px; cursor: pointer; }
 @media (min-width: 641px) { .hero-meta { padding-right: 80px; } }
 @media (max-width: 640px) { .voice-dock { right: 16px; bottom: 148px; } }
+/* Phones get the real AI phone line; larger screens keep the browser call. */
+.voice-dock .voice-dial::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z'/%3E%3C/svg%3E"); }
+@media (min-width: 641px) { .voice-dock .voice-dial { display: none; } }
+@media (max-width: 640px) { .voice-dock #voice-call { display: none; } }
 .quick-answer { display: grid; gap: 12px; }
 .quick-answer .lead { max-width: 900px; }
 
