@@ -7,7 +7,7 @@ Fil Rouge Atelier is a fictional demo business for a portfolio project. All pric
 - Services: paint protection film (PPF), color change wraps, chrome delete, ceramic coating, ceramic window tint, wheels and tires, body kits and exhaust.
 - Area: Old Town Scottsdale, Arizona. Serving Scottsdale, Paradise Valley, Phoenix, Tempe and Mesa.
 - Hours: Monday to Friday, 9:00 AM to 6:00 PM.
-- Phone: (480) 555-0142.
+- Phone: (804) 537-4034.
 - Exact prices are confirmed after a 15-minute in-person inspection.
 
 ## Prices and timing

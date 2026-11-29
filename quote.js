@@ -113,7 +113,7 @@ async function send() {
   } catch (err) {
     // Keep the answers on screen so the lead isn't lost.
     const detail = err.name === "Error" && err.message ? err.message : "We couldn't send your request.";
-    error.textContent = `${detail} Please try again or call (480) 555-0142.`;
+    error.textContent = `${detail} Please try again or call (804) 537-4034.`;
     next.textContent = "Try again";
     window.turnstile?.reset(); // tokens are single-use
   } finally {
