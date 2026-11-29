@@ -41,6 +41,8 @@ Browser → `/api/events` on Vercel → Make → HubSpot.
 
 AI chat: Botpress → `/api/chat-lead` on Vercel → Make → HubSpot under AI Qualified.
 
+AI WhatsApp: the same Botpress bot answers on WhatsApp at +1 (804) 537-4127, through Meta's WhatsApp Cloud API (Botpress manual configuration with a system-user token). Leads use the same `/api/chat-lead` route. The homepage's green button opens `wa.me/18045374127`. Meta requires the app to be published, with `privacy.html` as its privacy and data deletion page. Create a fresh Meta portfolio and WhatsApp account per client, on the client's own Facebook account; an account tied to a banned business gets restricted.
+
 AI voice in the browser: ElevenAgents → `/api/voice-lead` on Vercel → Make → HubSpot under AI Qualified.
 
 AI phone line: a free Vapi US number, +1 (804) 537-4034, answered by the Vapi assistant "Fil Rouge Phone Receptionist" → `save_lead` API request tool → `/api/phone-lead` on Vercel → Make → HubSpot under AI Qualified. Its prompt is `chat/phone-agent-prompt.txt`. Free Vapi numbers take US calls only, calls are capped at 180 seconds, and the line stops answering when the Vapi credit runs out.
